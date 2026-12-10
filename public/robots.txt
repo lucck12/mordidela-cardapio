@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /pedido/
+Sitemap: https://www.mordidela.com.br/sitemap.xml
